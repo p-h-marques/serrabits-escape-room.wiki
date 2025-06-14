@@ -1,5 +1,3 @@
-# Hello world!
-
 Aqui eu vou explicar um pouco o passo a passo da elaboração da solução, desde o planejamento até a entrega final!
 
 ### #1: Diagrama de sequência
