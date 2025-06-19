@@ -20,4 +20,55 @@ Com o diagrama de sequência concluído, consegui identificar alguns potenciais 
 - Modal de sucesso na etapa
 - Modal de erro na etapa
 
-E com isso, já foi possível rascunhar algumas telas
+E com isso, já foi possível rascunhar algumas telas:
+
+![image](https://github.com/user-attachments/assets/da37f40d-216f-44d7-ba15-9579e8b5bdbe)
+
+Caso queira visualizar o protótipo feito, ele está disponível [aqui!](https://www.figma.com/design/32gogFpxlI3vB9YOKb05Sf/serrabits-escape-room?node-id=0-1&t=5cDYBqNyDWBZ3bnz-1)
+
+### #3: Desenvolvimento
+
+Com todos os recursos de Backend e Frontend já levantados, agora é a hora do desenvolvimento! Nessa etapa, tomei algumas decisões para direcionar meu processo:
+
+- Ao invés de fazer todos os recursos de backend primeiro, ou todos os componentes & modais, decidi seguir o diagrama de sequência, estruturando os recursos na ordem a qual o usuário percorrerá a aplicação;
+- Com a maioria das entidades da aplicação já identificadas, vou rascunhar previamente a estrutura da aplicação, para que eu possa alocar os recursos de forma organizada;
+
+### #4: Estrutura da aplicação
+
+```
+src/
+├── assets/
+│   └── fibonacci.png
+├── components/
+│   ├── Header/
+│   ├── DefaultText/
+│   ├── BigText/
+│   ├── Button/
+│   ├── NumberButton/
+│   └── SecondaryButton/
+├── entities/
+├── migrations/
+├── types/
+│   ├── user/
+│   ├── EnumStep/
+│   └── answer/
+├── guards/
+│   └── withCorrectStep/
+├── hooks/
+│   └── useStoredUser/
+├── modals/
+│   ├── LoaderModal/
+│   ├── SuccessModal/
+│   └── ErrorModal/
+├── pages/
+│   ├── api/
+│   │   ├── get/
+│   │   │   └── register user by id/
+│   │   └── validate answer/
+│   ├── Welcome/
+│   ├── Fibonacci/
+│   ├── Keys/
+│   ├── TicTacToe/
+│   └── TheEnd/
+```
+
